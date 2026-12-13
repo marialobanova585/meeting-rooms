@@ -52,5 +52,6 @@ ruff check .
 
 ## GitHub Actions (один pull request)
 
-- Запуск с ошибкой: 
-- Запуск после исправления: 
+- Запуск с ошибкой: https://github.com/marialobanova585/meeting-rooms/actions/runs/49157514946/job/151218392166?pr=1
+
+- Запуск после исправления: https://github.com/marialobanova585/meeting-rooms/actions/runs/49157936717/job/151219749823?pr=1
